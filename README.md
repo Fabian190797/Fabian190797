@@ -1,16 +1,18 @@
-## Hi there 👋
+# ¡Hola! 👋 Soy Fabián Díaz Arteaga
 
-<!--
-**Fabian190797/Fabian190797** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador web en formación, enfocado principalmente en **frontend**.  
+Estoy construyendo proyectos reales para seguir mejorando y ganar experiencia práctica.
 
-Here are some ideas to get you started:
+### 🔧 Tecnologías que estoy aprendiendo
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎯 Objetivo
+Crear un portafolio sólido y conseguir mi primer oportunidad como desarrollador web.
+
+### 📬 Contacto
+- Email: fabiandiaz190797@gmail.com
+- GitHub: https://github.com/Fabian190797
+-Telefono: +52 1 441 276 7795
